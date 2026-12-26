@@ -10,10 +10,11 @@ Parametric 3D CAD for modeling and 3D printing, built from scratch in the image 
 
 ## Why ReFusion exists
 
-Fusion is a powerful tool, and its way of working is worth keeping. But for everyday modeling and printing, four things got in the way:
+Fusion is a powerful tool, and its way of working is worth keeping. But for everyday modeling and printing, five things got in the way:
 
 - **It is too heavy for slow computers.** A simple part should not need a powerful machine.
 - **It has no Linux version.**
+- **It has no Ukrainian interface.**
 - **It lacks tools for real work with AI agents**, where an agent sees the model, changes it, and a person checks the result.
 - **It brings one more cloud**, when you already have others.
 
@@ -22,6 +23,7 @@ So ReFusion appeared: familiar to anyone who knows Fusion, but written anew.
 ## What it does differently
 
 - **Its own core, from scratch.** The geometry kernel, constraint solver, interface and file formats are written in Rust without third-party libraries. No Fusion code is used: only the approach is similar – sketches, a history you can edit at any step, components and joints, the same mouse navigation.
+- **In Ukrainian and English.** Menus, dialogs, hints and error messages; the language is switched in the program.
 - **Light.** The whole program is a single web page of about 7 MB or a small application. It opens right in Chrome, with nothing to install.
 - **Mac, Windows, Linux and the browser** – one program with the same features at its core.
 - **An agent inside the program.** Talk to Claude next to the model: point at a face or an edge with a mark, set conditions such as "do not touch this", and accept or reject the changes as a whole. You need your own Anthropic API key; without an agent everything works too.
@@ -46,12 +48,15 @@ So ReFusion appeared: familiar to anyone who knows Fusion, but written anew.
 
 **[Відкрити в Chrome](https://refusion.web.app/app/)** · [Завантажити](../../releases) · [Опис](https://refusion.web.app/readme.html) · [Що нового](https://refusion.web.app/history.html) · [Приватність](https://refusion.web.app/privacy.html)
 
+![Інтерфейс українською: агент питає, яке ребро заокруглити](https://refusion.web.app/docs/img/agent-uk.jpg)
+
 ## Чому зʼявився ReFusion
 
-Fusion – потужний інструмент, і його спосіб роботи вартий того, щоб його зберегти. Але для щоденного моделювання й друку заважали чотири речі:
+Fusion – потужний інструмент, і його спосіб роботи вартий того, щоб його зберегти. Але для щоденного моделювання й друку заважали пʼять речей:
 
 - **Він надважкий для повільних компʼютерів.** Проста деталь не повинна вимагати потужної машини.
 - **Його немає для Linux.**
+- **У ньому немає українського інтерфейсу.**
 - **У ньому бракує інструментів для повноцінної роботи з ШІ-агентами**, коли агент бачить модель, змінює її, а людина перевіряє результат.
 - **Він додає ще одну хмару**, хоча у вас уже є інші.
 
@@ -60,6 +65,7 @@ Fusion – потужний інструмент, і його спосіб ро�
 ## Що в ньому інакше
 
 - **Власне ядро з нуля.** Геометричне ядро, розвʼязувач обмежень, інтерфейс і формати файлів написано на Rust без сторонніх бібліотек. Коду Fusion тут немає, подібний лише підхід: ескізи, історія, у якій можна змінити будь-який крок, компоненти й зʼєднання, та сама навігація мишею.
+- **Українською й англійською.** Меню, вікна, підказки й повідомлення про помилки; мова перемикається в самій програмі.
 - **Легкий.** Уся програма – одна вебсторінка приблизно на 7 МБ або невеликий застосунок. Відкривається просто в Chrome, без встановлення.
 - **Mac, Windows, Linux і браузер** – одна програма зі спільною основою.
 - **Агент просто в програмі.** Розмовляйте з Claude поруч із моделлю: покажіть грань чи ребро позначкою, поставте умову на зразок «цього не чіпати», а зміни прийміть або відхиліть цілком. Потрібен власний ключ Anthropic API; без агента все теж працює.
