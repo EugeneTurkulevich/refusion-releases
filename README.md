@@ -24,10 +24,10 @@ So ReFusion appeared: familiar to anyone who knows Fusion, but written anew.
 
 - **Its own core, from scratch.** The geometry kernel, constraint solver, interface and file formats are written in Rust without third-party libraries. No Fusion code is used: only the approach is similar – sketches, a history you can edit at any step, components and joints, the same mouse navigation.
 - **In Ukrainian and English.** Menus, dialogs, hints and error messages; the language is switched in the program.
-- **Light.** The whole program is a single web page of about 7 MB or a small application. It opens right in Chrome, with nothing to install.
+- **Light.** The whole program is a single web page of about 9 MB or a small application. It opens right in Chrome, with nothing to install.
 - **Mac, Windows, Linux and the browser** – one program with the same features at its core.
 - **An agent inside the program.** Talk to Claude next to the model: point at a face or an edge with a mark, set conditions such as "do not touch this", and accept or reject the changes as a whole. You need your own Anthropic API key; without an agent everything works too.
-- **Your own agent through MCP.** The desktop application lets in Claude Code and other MCP clients, only with your permission. The browser version does not have this.
+- **Your own agent through MCP.** Claude Code and other MCP clients can work with the open design, only with your permission: the desktop application accepts them on your computer, and the browser version connects them through a relay (**Discuss → Connect an Agent**).
 - **Your own tools.** Describe an operation in words, and the agent builds it as a tool with fields that you can run again, edit and share. For example, [Body Wrap](https://github.com/EugeneTurkulevich/refusion-releases/releases/latest/download/Body_Wrap.rftool) makes a closed shell around any body with a set gap and wall thickness: download the file and add it with **MY TOOLS → Import Tool…**.
 - **The cloud you already have.** Documents can be kept on your Google Drive, and the program sees only its own files there. It is available in the applications and on the website; the downloaded browser page works with files only. On Windows and Linux it has not yet been tried with real Google. Signing in is optional: files on your computer are enough.
 - **Ready for 3D printing.** Print Check finds thin walls, overhangs and open meshes; there are tools for plastic enclosures (screw bosses, lips and grooves, snap fits) and mesh repair. Projects are saved as `.3mf`, which slicers read; STEP, STL and other formats are supported.
@@ -66,10 +66,10 @@ Fusion – потужний інструмент, і його спосіб ро�
 
 - **Власне ядро з нуля.** Геометричне ядро, розвʼязувач обмежень, інтерфейс і формати файлів написано на Rust без сторонніх бібліотек. Коду Fusion тут немає, подібний лише підхід: ескізи, історія, у якій можна змінити будь-який крок, компоненти й зʼєднання, та сама навігація мишею.
 - **Українською й англійською.** Меню, вікна, підказки й повідомлення про помилки; мова перемикається в самій програмі.
-- **Легкий.** Уся програма – одна вебсторінка приблизно на 7 МБ або невеликий застосунок. Відкривається просто в Chrome, без встановлення.
+- **Легкий.** Уся програма – одна вебсторінка приблизно на 9 МБ або невеликий застосунок. Відкривається просто в Chrome, без встановлення.
 - **Mac, Windows, Linux і браузер** – одна програма зі спільною основою.
 - **Агент просто в програмі.** Розмовляйте з Claude поруч із моделлю: покажіть грань чи ребро позначкою, поставте умову на зразок «цього не чіпати», а зміни прийміть або відхиліть цілком. Потрібен власний ключ Anthropic API; без агента все теж працює.
-- **Власний агент через MCP.** Застосунок для компʼютера впускає Claude Code та інші клієнти MCP, лише з вашого дозволу. У версії для браузера цього немає.
+- **Власний агент через MCP.** Claude Code та інші клієнти MCP можуть працювати з відкритою моделлю лише з вашого дозволу: застосунок приймає їх на вашому компʼютері, а версія в браузері – крізь посередника (**Обговорити → Зʼєднати агента**).
 - **Власні інструменти.** Опишіть операцію словами, і агент складе з неї інструмент із полями, який можна запускати знову, змінювати й передавати іншим. Наприклад, [Body Wrap](https://github.com/EugeneTurkulevich/refusion-releases/releases/latest/download/Body_Wrap.rftool) робить замкнену обгортку навколо будь-якого тіла із заданими зазором і товщиною стінок: завантажте файл і додайте його через **МОЇ ІНСТРУМЕНТИ → Імпортувати інструмент…**.
 - **Хмара, яка у вас уже є.** Документи можна тримати на своєму Google Drive, і програма бачить там лише власні файли. Це є в застосунках і на сайті; завантажена сторінка для браузера працює лише з файлами. У Windows і Linux це ще не пробували зі справжнім Google. Вхід необовʼязковий: досить і файлів на компʼютері.
 - **Готовий до 3D-друку.** Print Check знаходить тонкі стінки, нависання й незамкнені сітки; є інструменти для пластикових корпусів (бобишки під гвинти, гребінь і паз, защіпки) та ремонт сіток. Проєкт зберігається у `.3mf`, який читають слайсери; підтримуються STEP, STL та інші формати.
